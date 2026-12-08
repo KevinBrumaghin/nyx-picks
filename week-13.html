@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyx Picks — Week 13 Results</title>
+<style>
+  :root { --bg:#0b0e1a; --card:#141a2e; --line:#232c47; --txt:#e8ecf7; --dim:#94a0c2; --acc:#8b7bff; --good:#3ddc97; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+  header { padding:44px 20px 8px; text-align:center; }
+  header h1 { margin:0; font-size:42px; letter-spacing:.5px; }
+  header h1 .moon { color:var(--acc); }
+  header p { color:var(--dim); margin:6px 0 0; }
+  .wrap { max-width:920px; margin:0 auto; padding:16px; }
+  .strip { display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin:18px 0 6px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 18px; text-align:center; }
+  .stat b { display:block; font-size:22px; }
+  .stat span { color:var(--dim); font-size:13px; }
+  h2 { margin:30px 0 10px; font-size:22px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; }
+  .card h3 { margin:2px 0 8px; font-size:19px; }
+  .rec { color:var(--dim); font-weight:400; font-size:14px; }
+  .pick { font-weight:700; color:var(--acc); margin-bottom:6px; }
+  .row { color:var(--txt); font-size:14.5px; margin:2px 0; }
+  .nav { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin:14px 0 4px; }
+  .nav a { color:var(--dim); text-decoration:none; border:1px solid var(--line); padding:5px 14px; border-radius:999px; font-size:14px; }
+  .nav a.on { color:var(--txt); border-color:var(--acc); background:rgba(139,123,255,.12); font-weight:700; }
+  .final { font-size:21px; font-weight:800; margin:6px 0 2px; }
+  .hit { display:inline-block; margin-top:8px; background:rgba(61,220,151,.12); color:var(--good); border:1px solid rgba(61,220,151,.4); padding:3px 10px; border-radius:999px; font-size:12.5px; font-weight:700; }
+  .miss { display:inline-block; margin-top:8px; background:rgba(255,107,107,.10); color:#ff8f8f; border:1px solid rgba(255,107,107,.4); padding:3px 10px; border-radius:999px; font-size:12.5px; font-weight:700; }
+  .flagres { display:inline-block; margin-top:8px; margin-left:6px; color:var(--dim); border:1px solid var(--line); padding:3px 10px; border-radius:999px; font-size:12.5px; }
+  .zone { margin-top:10px; }
+  .zlabel { font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--dim); margin-bottom:2px; }
+  .tip { position:relative; cursor:help; }
+  .tip::after { content:attr(data-tip); position:absolute; left:50%; bottom:calc(100% + 10px); transform:translateX(-50%) translateY(4px); width:max-content; max-width:min(270px, 80vw); background:#0d1120; color:#e8ecf7; border:1px solid #8b7bff; border-radius:10px; padding:10px 12px; font-size:13px; font-weight:400; line-height:1.5; text-align:left; white-space:normal; opacity:0; pointer-events:none; transition:opacity .15s ease, transform .15s ease; z-index:60; box-shadow:0 10px 30px rgba(0,0,0,.55); }
+  .tip:hover::after, .tip:focus::after { opacity:1; transform:translateX(-50%) translateY(0); }
+  .tip:focus { outline:2px solid #8b7bff; outline-offset:2px; }
+  .verdicts { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:12px; }
+  .verdicts .hit, .verdicts .miss, .verdicts .flagres { margin-top:0; margin-left:0; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin-top:14px; }
+  .panel p, .panel li { color:var(--dim); }
+  .panel strong { color:var(--txt); }
+  footer { color:var(--dim); font-size:13px; text-align:center; padding:28px 16px 40px; }
+</style>
+</head>
+<body>
+<header>
+  <h1><span class="moon">☾</span> NYX PICKS</h1>
+  <p>Week 13 — what the model said, and what actually happened.</p>
+</header>
+<div class="wrap">
+  <nav class="nav"><a href="week-06.html">Week 6</a><a href="week-07.html">Week 7</a><a href="week-08.html">Week 8</a><a href="week-09.html">Week 9</a><a href="week-10.html">Week 10</a><a href="week-11.html">Week 11</a><a href="week-12.html">Week 12</a><a href="week-13.html" class="on">Week 13</a><a href="index.html">Week 14 · current</a></nav>
+  <div class="strip">
+    <div class="stat"><b>7–7</b><span>Week 13 picks (straight up)</span></div>
+    <div class="stat"><b>2/6</b><span>Spread flags vs Vegas (ATS)</span></div>
+    <div class="stat"><b>0.241</b><span>Brier score (0.25 = coin flip)</span></div>
+  </div>
+  <h2>Week 13 · Predictions vs finals</h2>
+  <div class="grid">
+<article class="card">
+  <h3>KC @ LAR</h3>
+  <div class="final">KC 17 · LAR 10</div>
+  <div class="zone"><div class="zlabel">Model</div><div class="row">Pick: LAR — 51%</div><div class="row">Model spread: LAR -0.2</div></div>
+  <div class="zone"><div class="zlabel">Vegas</div><div class="row">Closing line: LAR +1.5</div></div>
+  <div class="verdicts"><span class="miss tip" tabindex="0" data-tip="Model pick: LAR at 51% confidence. Final: KC 17, LAR 10 — LAR lost, so the pick missed.">PICK ✗</span><span class="miss tip" tabindex="0" data-tip="ATS = against the spread. Line: LAR +1.5 at the DraftKings close. LAR lost 10–17, a 7-point margin — short of the 1.5-point line. So the pick did not cover the spread.">ATS ✗ no cover</span></div>
+</article><article class="card">
+  <h3>DET @ ATL</h3>
+  <div class="final">DET 20 · ATL 12</div>
+  <div class="zone"><div class="zlabel">Model</div><div class="row">Pick: DET — 75%</div><div class="row">Model spread: ATL +7.1</div></div>
+  <div class="zone"><div class="zlabel">Vegas</div><div class="row">Closing line: ATL +6.5</div></div>
+  <div class="verdicts"><span class="hit tip" tabindex="0" data-tip="Model pick: DET at 75% confidence. Final: DET 20, ATL 12 — DET won, so the pick hit.">PICK ✓</span><span class="hit tip" tabindex="0" data-tip="ATS = against the spread. Line: DET -6.5 at the DraftKings close. DET won 20–12 (by 8), clearing the 6.5 points the line demanded. So the pick covered the spread.">ATS ✓ covered</span></div>
+</article><article class="card">
+  <h3>JAX @ CHI</h3>
+  <div class="final">JAX 9 · CHI 27</div>
+  <div class="zone"><div class="zlabel">Model</div><div class="row">Pick: JAX — 58%</div><div class="row">Model spread: CHI +2.6</div></div>
+  <div class="zone"><div class="zlabel">Vegas</div><div class="row">Closing line: CHI -3.0</div></div>
+  <div class="verdicts"><span class="miss tip" tabindex="0" data-tip="Model pick: JAX at 58% confidence. Final: CHI 27, JAX 9 — JAX lost, so the pick missed.">PICK ✗</span><span class="miss tip" tabindex="0" data-tip="ATS = against the spread. Line: JAX +3.0 at the DraftKings close. JAX lost 9–27, a 18-point margin — short of the 3-point line. So the pick did not cover the spread.">ATS ✗ no cover</span><span class="flagres tip" tabindex="0" data-tip="Spread flag: the model made this CHI +2.6; Vegas closed CHI -3.0 — a 5.6-point disagreement (3+ triggers a flag). The model said JAX was the mispriced side. JAX lost 9–27; graded against the closing line, the flag missed.">Flag on JAX: MISS ✗</span></div>
+</article><article class="card">
+  <h3>CIN @ CLE</h3>
+  <div class="final">CIN 10 · CLE 27</div>
+  <div class="zone"><div class="zlabel">Model</div><div class="row">Pick: CIN — 77%</div><div class="row">Model spread: CLE +7.9</div></div>
+  <div class="zone"><div class="zlabel">Vegas</div><div class="row">Closing line: CLE +7.0</div></div>
+  <div class="verdicts"><span class="miss tip" tabindex="0" data-tip="Model pick: CIN at 77% confidence. Final: CLE 27, CIN 10 — CIN lost, so the pick missed.">PICK ✗</span><span class="miss tip" tabindex="0" data-tip="ATS = against the spread. Line: CIN -7.0 at the DraftKings close. CIN lost 10–27, a 17-point margin — short of the 7-point line. So the pick did not cover the spread.">ATS ✗ no cover</span></div>
+</article><article class="card">
+  <h3>WSH @ TEN</h3>
+  <div class="final">WSH 20 · TEN 27</div>
+  <div class="zone"><div class="zlabel">Model</div><div class="row">Pick: WSH — 59%</div><div class="row">Model spread: TEN +3.0</div></div>
+  <div class="zone"><div class="zlabel">Vegas</div><div class="row">Closing line: TEN +3.5</div></div>
+  <div class="verdicts"><span class="miss tip" tabindex="0" data-tip="Model pick: WSH at 59% confidence. Final: TEN 27, WSH 20 — WSH lost, so the pick missed.">PICK ✗</span><span class="miss tip" tabindex="0" data-tip="ATS = against the spread. Line: WSH -3.5 at the DraftKings close. WSH lost 20–27, a 7-point margin — short of the 3.5-point line. So the pick did not cover the spread.">ATS ✗ no cover</span></div>
+</article><article class="card">
+  <h3>GB @ NO</h3>
+  <div class="final">GB 33 · NO 20</div>
+  <div class="zone"><div class="zlabel">Model</div><div class="row">Pick: GB — 62%</div><div class="row">Model spread: NO +3.8</div></div>
+  <div class="zone"><div class="zlabel">Vegas</div><div class="row">Closing line: NO +6.5</div></div>
+  <div class="verdicts"><span class="hit tip" tabindex="0" data-tip="Model pick: GB at 62% confidence. Final: GB 33, NO 20 — GB won, so the pick hit.">PICK ✓</span><span class="hit tip" tabindex="0" data-tip="ATS = against the spread. Line: GB -6.5 at the DraftKings close. GB won 33–20 (by 13), clearing the 6.5 points the line demanded. So the pick covered the spread.">ATS ✓ covered</span></div>
+</article><article class="card">
+  <h3>SF @ NYG</h3>
+  <div class="final">SF 33 · NYG 23</div>
+  <div class="zone"><div class="zlabel">Model</div><div class="row">Pick: SF — 73%</div><div class="row">Model spread: NYG +6.4</div></div>
+  <div class="zone"><div class="zlabel">Vegas</div><div class="row">Closing line: NYG +7.0</div></div>
+  <div class="verdicts"><span class="hit tip" tabindex="0" data-tip="Model pick: SF at 73% confidence. Final: SF 33, NYG 23 — SF won, so the pick hit.">PICK ✓</span><span class="hit tip" tabindex="0" data-tip="ATS = against the spread. Line: SF -7.0 at the DraftKings close. SF won 33–23 (by 10), clearing the 7 points the line demanded. So the pick covered the spread.">ATS ✓ covered</span></div>
+</article><article class="card">
+  <h3>LAC @ TB</h3>
+  <div class="final">LAC 12 · TB 20</div>
+  <div class="zone"><div class="zlabel">Model</div><div class="row">Pick: TB — 79%</div><div class="row">Model spread: TB -8.6</div></div>
+  <div class="zone"><div class="zlabel">Vegas</div><div class="row">Closing line: TB -6.0</div></div>
+  <div class="verdicts"><span class="hit tip" tabindex="0" data-tip="Model pick: TB at 79% confidence. Final: TB 20, LAC 12 — TB won, so the pick hit.">PICK ✓</span><span class="hit tip" tabindex="0" data-tip="ATS = against the spread. Line: TB -6.0 at the DraftKings close. TB won 20–12 (by 8), clearing the 6 points the line demanded. So the pick covered the spread.">ATS ✓ covered</span></div>
+</article><article class="card">
+  <h3>MIA @ DEN</h3>
+  <div class="final">MIA 10 · DEN 41</div>
+  <div class="zone"><div class="zlabel">Model</div><div class="row">Pick: DEN — 77%</div><div class="row">Model spread: DEN -7.6</div></div>
+  <div class="zone"><div class="zlabel">Vegas</div><div class="row">Closing line: DEN -16.5</div></div>
+  <div class="verdicts"><span class="hit tip" tabindex="0" data-tip="Model pick: DEN at 77% confidence. Final: DEN 41, MIA 10 — DEN won, so the pick hit.">PICK ✓</span><span class="hit tip" tabindex="0" data-tip="ATS = against the spread. Line: DEN -16.5 at the DraftKings close. DEN won 41–10 (by 31), clearing the 16.5 points the line demanded. So the pick covered the spread.">ATS ✓ covered</span><span class="flagres tip" tabindex="0" data-tip="Spread flag: the model made this DEN -7.6; Vegas closed DEN -16.5 — an 8.9-point disagreement (3+ triggers a flag). The model said MIA was the mispriced side. MIA lost 10–41; graded against the closing line, the flag missed.">Flag on MIA: MISS ✗</span></div>
+</article><article class="card">
+  <h3>PHI @ ARI</h3>
+  <div class="final">PHI 38 · ARI 39</div>
+  <div class="zone"><div class="zlabel">Model</div><div class="row">Pick: ARI — 59%</div><div class="row">Model spread: ARI -3.1</div></div>
+  <div class="zone"><div class="zlabel">Vegas</div><div class="row">Closing line: ARI +3.5</div></div>
+  <div class="verdicts"><span class="hit tip" tabindex="0" data-tip="Model pick: ARI at 59% confidence. Final: ARI 39, PHI 38 — ARI won, so the pick hit.">PICK ✓</span><span class="hit tip" tabindex="0" data-tip="ATS = against the spread. Line: ARI +3.5 at the DraftKings close. ARI won 39–38 (by 1), clearing the 3.5 points the line demanded. So the pick covered the spread.">ATS ✓ covered</span><span class="flagres tip" tabindex="0" data-tip="Spread flag: the model made this ARI -3.1; Vegas closed ARI +3.5 — a 6.6-point disagreement (3+ triggers a flag). The model said ARI was the mispriced side. ARI won 39–38; graded against the closing line, the flag hit.">Flag on ARI: HIT ✓</span></div>
+</article><article class="card">
+  <h3>CAR @ MIN</h3>
+  <div class="final">CAR 17 · MIN 30</div>
+  <div class="zone"><div class="zlabel">Model</div><div class="row">Pick: MIN — 60%</div><div class="row">Model spread: MIN -3.2</div></div>
+  <div class="zone"><div class="zlabel">Vegas</div><div class="row">Closing line: MIN -6.5</div></div>
+  <div class="verdicts"><span class="hit tip" tabindex="0" data-tip="Model pick: MIN at 60% confidence. Final: MIN 30, CAR 17 — MIN won, so the pick hit.">PICK ✓</span><span class="hit tip" tabindex="0" data-tip="ATS = against the spread. Line: MIN -6.5 at the DraftKings close. MIN won 30–17 (by 13), clearing the 6.5 points the line demanded. So the pick covered the spread.">ATS ✓ covered</span><span class="flagres tip" tabindex="0" data-tip="Spread flag: the model made this MIN -3.2; Vegas closed MIN -6.5 — a 3.3-point disagreement (3+ triggers a flag). The model said CAR was the mispriced side. CAR lost 17–30; graded against the closing line, the flag missed.">Flag on CAR: MISS ✗</span></div>
+</article><article class="card">
+  <h3>BUF @ NE</h3>
+  <div class="final">BUF 24 · NE 26</div>
+  <div class="zone"><div class="zlabel">Model</div><div class="row">Pick: BUF — 70%</div><div class="row">Model spread: NE +5.7</div></div>
+  <div class="zone"><div class="zlabel">Vegas</div><div class="row">Closing line: NE +8.5</div></div>
+  <div class="verdicts"><span class="miss tip" tabindex="0" data-tip="Model pick: BUF at 70% confidence. Final: NE 26, BUF 24 — BUF lost, so the pick missed.">PICK ✗</span><span class="miss tip" tabindex="0" data-tip="ATS = against the spread. Line: BUF -8.5 at the DraftKings close. BUF lost 24–26, a 2-point margin — short of the 8.5-point line. So the pick did not cover the spread.">ATS ✗ no cover</span><span class="flagres tip" tabindex="0" data-tip="Spread flag: the model made this NE +5.7; Vegas closed NE +8.5 — a 2.8-point disagreement (3+ triggers a flag). The model said NE was the mispriced side. NE won 26–24; graded against the closing line, the flag hit.">Flag on NE: HIT ✓</span></div>
+</article><article class="card">
+  <h3>HOU @ PIT</h3>
+  <div class="final">HOU 10 · PIT 13</div>
+  <div class="zone"><div class="zlabel">Model</div><div class="row">Pick: HOU — 54%</div><div class="row">Model spread: PIT +1.2</div></div>
+  <div class="zone"><div class="zlabel">Vegas</div><div class="row">Closing line: PIT +2.5</div></div>
+  <div class="verdicts"><span class="miss tip" tabindex="0" data-tip="Model pick: HOU at 54% confidence. Final: PIT 13, HOU 10 — HOU lost, so the pick missed.">PICK ✗</span><span class="miss tip" tabindex="0" data-tip="ATS = against the spread. Line: HOU -2.5 at the DraftKings close. HOU lost 10–13, a 3-point margin — short of the 2.5-point line. So the pick did not cover the spread.">ATS ✗ no cover</span></div>
+</article><article class="card">
+  <h3>DAL @ SEA</h3>
+  <div class="final">DAL 10 · SEA 36</div>
+  <div class="zone"><div class="zlabel">Model</div><div class="row">Pick: DAL — 60%</div><div class="row">Model spread: SEA +3.2</div></div>
+  <div class="zone"><div class="zlabel">Vegas</div><div class="row">Closing line: SEA -6.5</div></div>
+  <div class="verdicts"><span class="miss tip" tabindex="0" data-tip="Model pick: DAL at 60% confidence. Final: SEA 36, DAL 10 — DAL lost, so the pick missed.">PICK ✗</span><span class="miss tip" tabindex="0" data-tip="ATS = against the spread. Line: DAL +6.5 at the DraftKings close. DAL lost 10–36, a 26-point margin — short of the 6.5-point line. So the pick did not cover the spread.">ATS ✗ no cover</span><span class="flagres tip" tabindex="0" data-tip="Spread flag: the model made this SEA +3.2; Vegas closed SEA -6.5 — a 9.7-point disagreement (3+ triggers a flag). The model said DAL was the mispriced side. DAL lost 10–36; graded against the closing line, the flag missed.">Flag on DAL: MISS ✗</span></div>
+</article>
+  </div>
+  
+  <h2>Reading the board: spread flags &amp; the Brier score</h2>
+  <div class="panel">
+    <p><strong>What is a spread flag?</strong> A flag appears when the model's spread disagrees with the Vegas spread by <strong>3 or more points</strong>. Inside about 3 points, model and market disagreeing is just noise — different rounding, a bit of public money, a line that moved an hour ago. At 3+ points, one side is making a real claim the other rejects, and the flag names the team the model thinks is mispriced.</p>
+    <p><strong>Why flags happen.</strong> The model only eats statistics, so it can be slow on things Vegas prices instantly — a midweek injury, a quarterback quietly playing hurt. Or the reverse: Vegas shades popular teams because it knows the public will bet them anyway, and a stats-only model refuses to pay that tax. Every flag is one of those two stories. The weekly grading exists to find out which story is usually true.</p>
+    <p><strong>A flag can oppose the model's own pick.</strong> The pick answers "who wins?" — the flag answers "where is the price wrong?" In Week 6 the model picked the Rams to beat Arizona <em>and</em> flagged Arizona getting 12.5 points as the mispriced side. Arizona won outright. The pick lost; the flag was the better read. That is why the two are graded separately.</p>
+    <p><strong>How flags are graded.</strong> Against the closing Vegas line, every Tuesday, published win or lose — Week 6 went 6/7. One week proves nothing: the standing rule here is three straight weeks at 55% or better before a flag record counts as a real edge, and a flag is never, by itself, a betting recommendation. It does not know what price you got, or what you can afford to lose.</p>
+  </div>
+  <div class="panel">
+    <p><strong>What is the Brier score?</strong> The record tells you whether the pick won. The Brier score tells you whether the <em>confidence</em> was earned. For every game: take the model's win probability for the team that actually won, subtract 1, square it, then average over all games.</p>
+    <p>Call a game at 80% and win: (0.80 − 1)² = <strong>0.04</strong>, an excellent mark. Call it at 80% and lose: (0.80 − 0)² = <strong>0.64</strong> — the square makes confident misses cost far more than confident hits earn. Shrug 50/50 on everything and you score exactly <strong>0.25</strong>, the coin-flip baseline. The scale runs 0 (perfect) to 1 (perfectly wrong), lower is better.</p>
+    <p>Week 6 scored <strong>0.226</strong> — better than the coin-flip line, honestly short of sharp. One game shows why the number matters: Kansas City at 82% winning was worth 0.03, while the Rams at 66% losing cost 0.44 on its own. A model can post a winning record and still be badly calibrated; the Brier score is how you catch that.</p>
+  </div>
+
+  <footer>Model version: v2 · Graded the Tuesday after MNF · For entertainment and information only — not betting advice.</footer>
+</div>
+</body>
+</html>
